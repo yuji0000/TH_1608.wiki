@@ -17,4 +17,4 @@
 
 ### Devpost
 - [ ] デモ動画を追加してみましょう！:muscle:
-- 画像のリンクが上手くDevpostに反映されていないようです。画像はDevpost上のImageをアップする部分に移動してみてください。:muscle:
+- [ ] 画像のリンクが上手くDevpostに反映されていないようです。画像はDevpost上のImageをアップする部分に移動してみてください。:muscle:
